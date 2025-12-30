@@ -4,9 +4,7 @@ export async function GET(request: NextRequest) {
   try {
     const { prisma } = await import("@/lib/prisma");
     const tasks = await prisma.task.findMany({
-      orderBy: {
-        createdAt: 'desc'
-      }
+      orderBy: { createdAt: 'desc' }
     });
     return NextResponse.json(tasks);
   } catch (error) {
@@ -36,11 +34,8 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error('Erro no POST:', error);
     return NextResponse.json(
-      { 
-        error: 'Erro ao criar tarefa',
-        details: error instanceof Error ? error.message : 'Erro desconhecido'
-      },
+      { error: 'Erro ao criar tarefa', details: error instanceof Error ? error.message : 'Erro desconhecido' },
       { status: 500 }
     );
   }
-}  
+}

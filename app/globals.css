@@ -80,7 +80,7 @@ body {
   background-color: hsl(var(--background));
   color: hsl(var(--foreground));
   font-family: var(--font-vt323), monospace;
-  font-size: 1.125rem; /* 18px base */
+  font-size: 1.125rem;
   line-height: 1.6;
 }
 
@@ -88,7 +88,6 @@ body {
   font-size: inherit;
 }
 
-/* Windows 95 Retro Styles */
 .win95-button {
   border: 2px outset #c0c0c0;
   background: #c0c0c0;
@@ -141,7 +140,6 @@ textarea.win95-input:focus {
   outline: none;
 }
 
-/* Terminal Blocks */
 .terminal-block {
   background: #000000;
   border: 2px inset #c0c0c0;
@@ -258,7 +256,6 @@ textarea.win95-input:focus {
   line-height: 1.4;
 }
 
-/* Windows 95 Alert Window Styles */
 .win95-alert-window {
   position: fixed;
   top: 50%;

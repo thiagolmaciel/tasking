@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { VT323 } from "next/font/google";
 import "./globals.css";
 import { ToastProvider } from "@/lib/toast";
+import { Navbar } from "@/components/navbar";
 
 const vt323 = VT323({
   weight: "400",
@@ -25,6 +26,7 @@ export default function RootLayout({
         className={`${vt323.variable} antialiased`}
         style={{ fontFamily: 'var(--font-vt323)' }}
       >
+        <Navbar />
         {children}
         <ToastProvider />
       </body>
